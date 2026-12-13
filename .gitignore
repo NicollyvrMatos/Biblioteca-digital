@@ -7,3 +7,5 @@ backend/serviceAccountKey.json
 __pycache__/
 
 backend/firebase-service-account.json
+
+backend/uploads/
